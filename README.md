@@ -1,6 +1,7 @@
 # Onibaku Homebrew tap
 
 ```
+brew trust gentatsu/tap
 brew install --cask gentatsu/tap/ginnel
 ```
 
