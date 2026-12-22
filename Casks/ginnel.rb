@@ -1,6 +1,6 @@
 cask "ginnel" do
-  version "1.1.7"
-  sha256 "4a94e88716b208710fc9b3fc7da0ee9c3e5b5eb9423acec503903d7c11be3e94"
+  version "1.1.8"
+  sha256 "8f925e12caac31e743dbd34a7d14cc5065efc5b620786864d9177f088093241c"
 
   url "https://ginnel.onibaku.co.uk/Ginnel-#{version}.dmg"
   name "Ginnel"
